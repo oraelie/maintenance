@@ -1,4 +1,5 @@
-﻿body {
+﻿
+body {
 	font-family: Arial;
 	background-image: url('../Images/back_grd.png');
 	background-size: cover;
@@ -11,11 +12,15 @@
 .login-box {
 	width: 350px;
 	margin: 100px auto;
-	background: #007f5c;
+	background: rgba(255, 255, 255, 0.15);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
 	padding: 30px;
-	border-radius: 10px;
+	border-radius: 20px;
 	box-shadow: 0px 0px 15px black;
 	color: white;
+	box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+	z-index: 2;
 }
 
 .input-box {
@@ -23,19 +28,27 @@
 	padding: 10px;
 	margin-top: 5px;
 	box-sizing: border-box;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 14px;
+	box-sizing: border-box;
 }
 
 .login-btn {
 	width: 100%;
-	background: #808080;
+	background: #007f5c;
 	color: white;
-	border: none;
+/*	border: none;*/
 	padding: 10px;
 	cursor: pointer;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 14px;
+	box-sizing: border-box;
 }
 
 	.login-btn:hover {
-		background: #989898;
+		background: #00703c;
 	}
 
 .error-label {

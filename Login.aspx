@@ -53,11 +53,9 @@
 
     <!-- fake fields to trick browser autofill -->
 
-    <input type="text"
-           style="display:none" />
+    <input type="text" style="display:none" />
 
-    <input type="password"
-           style="display:none" />
+    <input type="password" style="display:none" />
 
     <div class="login-box">
 
