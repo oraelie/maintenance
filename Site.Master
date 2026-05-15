@@ -1,0 +1,128 @@
+﻿<%@ Master Language="VB"
+    AutoEventWireup="false"
+    CodeBehind="Site.Master.vb"
+    Inherits="Maintenance_Report.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+
+<head runat="server">
+
+    <title>Maintenance Report</title>
+
+    <link href="CSS/Master.css"
+          rel="stylesheet" />
+
+</head>
+
+<body>
+
+<form id="form1" runat="server">
+
+    <!-- TOP BAR -->
+
+    <div class="topbar">
+
+        <div class="left-section">
+
+            <button type="button"
+                    class="menu-toggle"
+                    onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <span class="system-title">
+                Maintenance Report
+            </span>
+
+        </div>
+
+        <div class="user-section">
+
+            <div class="user-info">
+
+                <asp:Label ID="lblUser"
+                    runat="server">
+                </asp:Label>
+
+                <br />
+
+                <asp:Label ID="lblGroup"
+                    runat="server"
+                    CssClass="group-label">
+                </asp:Label>
+
+            </div>
+
+            <asp:Button ID="btnLogout"
+                runat="server"
+                Text="Logout"
+                CssClass="logout-btn"
+                OnClick="btnLogout_Click" />
+
+        </div>
+
+    </div>
+
+    <!-- SIDEBAR -->
+
+    <div id="sidebar" class="sidebar">
+
+        <a href="Main.aspx">
+            Dashboard
+        </a>
+
+        <asp:Panel ID="pnlAdmin"
+            runat="server">
+
+            <a href="#">
+                Users Management
+            </a>
+
+            <a href="#">
+                System Settings
+            </a>
+
+        </asp:Panel>
+
+        <a href="#">
+            Reports
+        </a>
+
+    </div>
+
+    <!-- PAGE CONTENT -->
+
+    <div id="mainContent"
+         class="main-content">
+
+        <asp:ContentPlaceHolder
+            ID="MainContent"
+            runat="server">
+        </asp:ContentPlaceHolder>
+
+    </div>
+
+</form>
+
+<script>
+
+	function toggleMenu() {
+
+		var sidebar =
+			document.getElementById("sidebar");
+
+		var content =
+			document.getElementById("mainContent");
+
+		sidebar.classList.toggle("collapsed");
+
+		content.classList.toggle("expanded");
+	}
+
+</script>
+
+</body>
+
+</html>
