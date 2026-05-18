@@ -6,16 +6,16 @@
 <!DOCTYPE html>
 
 <html>
-
 <head runat="server">
 
     <title>Maintenance Report</title>
 
     <!-- GLOBAL CSS -->
-    <link href="CSS/Master.css?v=2" rel="stylesheet" type="text/css" />
+    <link href="CSS/Master.css" rel="stylesheet" type="text/css" />
 
     <!-- PAGE SPECIFIC CSS -->
-    <asp:ContentPlaceHolder ID="head" runat="server"> </asp:ContentPlaceHolder>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
 
 </head>
 
@@ -24,9 +24,9 @@
 <form id="form1" runat="server">
 
     <!-- TOP BAR -->
-
     <div class="topbar">
 
+        <!-- LEFT SECTION -->
         <div class="left-section">
 
             <button type="button"
@@ -41,6 +41,7 @@
 
         </div>
 
+        <!-- USER SECTION -->
         <div class="user-section">
 
             <div class="user-info">
@@ -69,39 +70,31 @@
     </div>
 
     <!-- SIDEBAR -->
-
     <div id="sidebar" class="sidebar">
 
-        <a href="Main.aspx">
-            Dashboard
-        </a>
+        <!-- COMMON MENU -->
+        <a href="Main.aspx">Dashboard</a>
+        <a href="Reports.aspx">Reports</a>
+        <a href="login.aspx">Back To log In</a>
 
-        <asp:Panel ID="pnlAdmin"
-            runat="server">
 
-            <a href="#">
-                Users Management
-            </a>
+        <!-- ADMIN ONLY MENU -->
+        <asp:Panel ID="pnlAdmin" runat="server">
 
-            <a href="#">
-                System Settings
-            </a>
+            <a href="Users.aspx">Users Management</a>
+            <a href="Settings.aspx">System Settings</a>
+            <a href="MaintenanceLogs.aspx">Maintenance Logs</a>
+            <a href="Equipment.aspx">Equipment List</a>
 
         </asp:Panel>
 
-        <a href="#">
-            Reports
-        </a>
-
     </div>
 
-    <!-- PAGE CONTENT -->
-
+    <!-- MAIN CONTENT -->
     <div id="mainContent"
          class="main-content">
 
-        <asp:ContentPlaceHolder
-            ID="MainContent"
+        <asp:ContentPlaceHolder ID="MainContent"
             runat="server">
         </asp:ContentPlaceHolder>
 
@@ -109,7 +102,8 @@
 
 </form>
 
-<script>
+<!-- SIDEBAR TOGGLE SCRIPT -->
+<script type="text/javascript">
 
 	function toggleMenu() {
 
@@ -122,6 +116,7 @@
 		sidebar.classList.toggle("collapsed");
 
 		content.classList.toggle("expanded");
+
 	}
 
 </script>

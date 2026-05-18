@@ -86,20 +86,13 @@ Partial Public Class Login
 
                 Dim groupName As String = ""
 
-                If user.IsMemberOf(
-                    pc,
-                    IdentityType.Name,
-                    "Maintenance_Admin") Then
+                If user.IsMemberOf(pc, IdentityType.Name, "Maintenance_Admin") Then
 
                     groupName = "Maintenance_Admin"
 
-                ElseIf user.IsMemberOf(
-                    pc,
-                    IdentityType.Name,
-                    "Maintenance_Users") Then
+                ElseIf user.IsMemberOf(pc, IdentityType.Name, "Maintenance_Users") Then
 
-                    groupName =
-                        "Maintenance_Users"
+                    groupName = "Maintenance_Users"
 
                 Else
 
@@ -110,8 +103,7 @@ Partial Public Class Login
 
                 End If
 
-                Dim fullName As String =
-                    user.GivenName & " " & user.Surname
+                Dim fullName As String = user.GivenName & " " & user.Surname
 
                 Session("Username") = username
                 Session("FullName") = fullName
