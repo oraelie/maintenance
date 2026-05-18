@@ -11,8 +11,11 @@
 
     <title>Maintenance Report</title>
 
-    <link href="CSS/Master.css"
-          rel="stylesheet" />
+    <!-- GLOBAL CSS -->
+    <link href="CSS/Master.css?v=2" rel="stylesheet" type="text/css" />
+
+    <!-- PAGE SPECIFIC CSS -->
+    <asp:ContentPlaceHolder ID="head" runat="server"> </asp:ContentPlaceHolder>
 
 </head>
 

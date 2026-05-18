@@ -1,101 +1,190 @@
-﻿body {
+﻿/* =========================================
+   GLOBAL PAGE STYLE
+========================================= */
+
+body {
 	margin: 0;
-	font-family: Arial;
+	font-family: "Segoe UI", Arial, sans-serif;
 	overflow-x: hidden;
+	background: #f4f6f9;
 }
 
-/* TOP BAR */
+
+/* =========================================
+   TOP BAR
+========================================= */
 
 .topbar {
 	height: 60px;
-	background: #0078D7;
+	background: linear-gradient( 90deg, #007f5c, #005f46 );
 	color: white;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	padding: 0 20px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+	position: relative;
+	z-index: 1000;
 }
+
+
+/* =========================================
+   LEFT SECTION
+========================================= */
 
 .left-section {
 	display: flex;
 	align-items: center;
 }
 
+
+/* =========================================
+   SYSTEM TITLE
+========================================= */
+
 .system-title {
 	font-size: 22px;
 	margin-left: 15px;
 	font-weight: bold;
+	letter-spacing: 0.5px;
 }
+
+
+/* =========================================
+   MENU BUTTON
+========================================= */
 
 .menu-toggle {
 	background: transparent;
 	border: none;
 	color: white;
-	font-size: 28px;
+	font-size: 30px;
 	cursor: pointer;
+	transition: 0.3s;
 }
 
-/* USER INFO */
+	.menu-toggle:hover {
+		transform: scale(1.1);
+		color: #FFD700;
+	}
+
+
+/* =========================================
+   USER SECTION
+========================================= */
 
 .user-section {
 	display: flex;
 	align-items: center;
 }
 
+
+/* =========================================
+   USER INFO
+========================================= */
+
 .user-info {
 	text-align: right;
 	margin-right: 15px;
+	line-height: 20px;
 }
+
+
+/* =========================================
+   GROUP LABEL
+========================================= */
 
 .group-label {
-	color: #FFD700;
+	color: white;
 	font-weight: bold;
+	font-size: 14px;
 }
+
+
+/* =========================================
+   LOGOUT BUTTON
+========================================= */
 
 .logout-btn {
-	background: red;
-	border: none;
+	background: linear-gradient( 135deg, #007f5c, #007f5c );
 	color: white;
-	padding: 8px 12px;
+	border: none;
+	padding: 10px 18px;
+	border-radius: 10px;
 	cursor: pointer;
+	font-weight: 600;
+	transition: all 0.3s ease;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
 
-/* SIDEBAR */
+	.logout-btn:hover {
+		background: linear-gradient( 135deg, #00703c, #00703c );
+		transform: translateY(-2px);
+		box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+	}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
 
 .sidebar {
 	width: 240px;
 	height: calc(100vh - 60px);
-	background: #1F2937;
+	background: linear-gradient( 180deg, #0F766E, #064E3B );
 	position: fixed;
 	top: 60px;
 	left: 0;
-	transition: 0.3s;
+	transition: all 0.3s ease;
 	overflow: hidden;
+	box-shadow: 4px 0 15px rgba(0,0,0,0.2);
 }
+
+
+	/* COLLAPSED SIDEBAR */
 
 	.sidebar.collapsed {
 		width: 70px;
 	}
 
+
+	/* =========================================
+   SIDEBAR LINKS
+========================================= */
+
 	.sidebar a {
 		display: block;
 		color: white;
 		text-decoration: none;
-		padding: 15px;
-		transition: 0.2s;
+		padding: 15px 20px;
+		font-size: 15px;
+		transition: all 0.3s ease;
+		border-left: 4px solid transparent;
 	}
 
+
+		/* SIDEBAR HOVER */
+
 		.sidebar a:hover {
-			background: #374151;
+			background: #00703c;
+			border-left: 4px solid #00C853;
+			padding-left: 25px;
+			color: #007f5c;
 		}
 
-/* CONTENT */
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
 
 .main-content {
 	margin-left: 240px;
 	padding: 20px;
-	transition: 0.3s;
+	transition: all 0.3s ease;
 }
+
+
+	/* CONTENT WHEN SIDEBAR COLLAPSED */
 
 	.main-content.expanded {
 		margin-left: 70px;

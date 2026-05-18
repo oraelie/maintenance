@@ -1,5 +1,89 @@
-﻿body {
+﻿/* GLOBAL PAGE STYLE */
+body {
 	margin: 0;
-	font-family: Arial;
-	background: #ffffff;
+	font-family: "Segoe UI", Arial, sans-serif;
+	background: #f4f6f9;
 }
+
+/* SIDEBAR */
+.sidebar {
+	width: 240px;
+	height: calc(100vh - 60px);
+	background: #1F2937;
+	position: fixed;
+	top: 60px;
+	left: 0;
+	transition: 0.3s;
+	overflow: hidden;
+}
+
+	.sidebar.collapsed {
+		width: 70px;
+	}
+
+	.sidebar a {
+		display: block;
+		color: white;
+		text-decoration: none;
+		padding: 15px;
+	}
+
+		.sidebar a:hover {
+			background: #374151;
+		}
+
+/* MAIN CONTENT */
+.main-content {
+	margin-left: 240px;
+	padding: 20px;
+	transition: 0.3s;
+}
+
+	.main-content.expanded {
+		margin-left: 70px;
+	}
+
+/* DASHBOARD CARD */
+.dashboard-card {
+	background: rgba(255, 255, 255, 0.85);
+	background-image: url('../Images/back_grd.png');
+	backdrop-filter: blur(14px);
+	-webkit-backdrop-filter: blur(14px);
+	max-width: 900px;
+	margin: 80px auto;
+	padding: 50px;
+	border-radius: 18px;
+	text-align: center;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+	transition: 0.3s;
+}
+
+	.dashboard-card:hover {
+		transform: translateY(-6px);
+		box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+		
+	}
+
+	.dashboard-card h1 {
+		font-size: 32px;
+		color: #1F2937;
+	}
+
+	.dashboard-card p {
+		color: #1F2937;
+	}
+
+/* BUTTON */
+.btn {
+	background: #007f5c;
+	color: white;
+	border: none;
+	padding: 10px 15px;
+	cursor: pointer;
+	border-radius: 30px;
+	
+}
+
+	.btn:hover {
+		background: #00703c;
+	}
