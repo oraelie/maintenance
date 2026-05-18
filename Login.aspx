@@ -42,10 +42,20 @@
 		};
 
 	</script>
+    
+    <script>
+
+		window.history.forward();
+
+		function noBack() {
+			window.history.forward();
+		}
+
+	</script>
 
 </head>
 
-<body>
+<body onload="noBack();"onpageshow="if (event.persisted) noBack();">
 
 <form id="form1"
       runat="server"
