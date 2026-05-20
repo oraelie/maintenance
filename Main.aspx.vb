@@ -1,8 +1,7 @@
 ﻿Partial Public Class Main
     Inherits System.Web.UI.Page
 
-    Protected Sub Page_Load(sender As Object,
-                            e As EventArgs) Handles Me.Load
+    Protected Sub Page_Load(sender As Object, e As EventArgs) Handles Me.Load
 
         ' SESSION CHECK
         If Session("Username") Is Nothing Then

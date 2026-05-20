@@ -1,6 +1,6 @@
-﻿/* =========================================
-   GLOBAL PAGE STYLE
-========================================= */
+﻿/* =========================
+   GLOBAL
+========================= */
 
 body {
 	margin: 0;
@@ -9,129 +9,101 @@ body {
 	background: #f4f6f9;
 }
 
-
-/* =========================================
+/* =========================
    TOP BAR
-========================================= */
+========================= */
 
 .topbar {
 	height: 60px;
-	background: linear-gradient( 90deg, #007f5c, #005f46 );
+	background: #007f5c;
 	color: white;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	padding: 0 20px;
-	box-shadow: 0 2px 12px rgba(0,0,0,0.15);
-	position: relative;
-	z-index: 1000;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.15);
 }
 
-
-/* =========================================
-   LEFT SECTION
-========================================= */
+/* LEFT SECTION */
 
 .left-section {
 	display: flex;
 	align-items: center;
 }
 
-
-/* =========================================
-   SYSTEM TITLE
-========================================= */
+/* TITLE */
 
 .system-title {
 	font-size: 22px;
-	margin-left: 15px;
 	font-weight: bold;
+	margin-left: 15px;
 	letter-spacing: 0.5px;
 }
 
-
-/* =========================================
-   MENU BUTTON
-========================================= */
+/* MENU BUTTON */
 
 .menu-toggle {
 	background: transparent;
 	border: none;
 	color: white;
-	font-size: 30px;
+	font-size: 24px;
 	cursor: pointer;
 	transition: 0.3s;
 }
 
 	.menu-toggle:hover {
 		transform: scale(1.1);
-		color: #FFD700;
 	}
 
-
-/* =========================================
+/* =========================
    USER SECTION
-========================================= */
+========================= */
 
 .user-section {
 	display: flex;
 	align-items: center;
 }
 
-
-/* =========================================
-   USER INFO
-========================================= */
-
 .user-info {
 	text-align: right;
 	margin-right: 15px;
-	line-height: 20px;
-}
-
-
-/* =========================================
-   GROUP LABEL
-========================================= */
-
-.group-label {
-	color: white;
-	font-weight: bold;
 	font-size: 14px;
 }
 
+.group-label {
+	color: #FFD700;
+	font-weight: bold;
+}
 
-/* =========================================
+/* =========================
    LOGOUT BUTTON
-========================================= */
+========================= */
 
 .logout-btn {
-	background: linear-gradient( 135deg, #007f5c, #007f5c );
-	color: white;
+	background: white;
+	color: #007f5c;
 	border: none;
 	padding: 10px 18px;
-	border-radius: 10px;
+	border-radius: 12px;
 	cursor: pointer;
-	font-weight: 600;
+	font-weight: bold;
 	transition: all 0.3s ease;
-	box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
 
 	.logout-btn:hover {
-		background: linear-gradient( 135deg, #00703c, #00703c );
+		background: #00703c;
+		color: white;
 		transform: translateY(-2px);
-		box-shadow: 0 6px 18px rgba(0,0,0,0.3);
 	}
 
-
-/* =========================================
+/* =========================
    SIDEBAR
-========================================= */
+========================= */
 
 .sidebar {
 	width: 240px;
 	height: calc(100vh - 60px);
-	background: linear-gradient( 180deg, #0F766E, #064E3B );
+	background: linear-gradient(180deg, #1f2937, #111827);
 	position: fixed;
 	top: 60px;
 	left: 0;
@@ -140,51 +112,58 @@ body {
 	box-shadow: 4px 0 15px rgba(0,0,0,0.2);
 }
 
-
-	/* COLLAPSED SIDEBAR */
+	/* COLLAPSED */
 
 	.sidebar.collapsed {
 		width: 70px;
 	}
 
-
-	/* =========================================
-   SIDEBAR LINKS
-========================================= */
+	/* SIDEBAR LINKS */
 
 	.sidebar a {
-		display: block;
+		display: flex;
+		align-items: center;
+		gap: 15px;
 		color: white;
 		text-decoration: none;
-		padding: 15px 20px;
+		padding: 16px 20px;
 		font-size: 15px;
 		transition: all 0.3s ease;
-		border-left: 4px solid transparent;
+		white-space: nowrap;
 	}
 
+		/* ICON */
 
-		/* SIDEBAR HOVER */
-
-		.sidebar a:hover {
-			background: #00703c;
-			border-left: 4px solid #00C853;
-			padding-left: 25px;
-			color: #007f5c;
+		.sidebar a i {
+			font-size: 18px;
+			min-width: 22px;
+			text-align: center;
 		}
 
+		/* HOVER */
 
-/* =========================================
+		.sidebar a:hover {
+			background: rgba(255,255,255,0.1);
+			padding-left: 28px;
+		}
+
+	/* HIDE TEXT WHEN COLLAPSED */
+
+	.sidebar.collapsed a span {
+		display: none;
+	}
+
+/* =========================
    MAIN CONTENT
-========================================= */
+========================= */
 
 .main-content {
 	margin-left: 240px;
-	padding: 20px;
+	padding: 25px;
 	transition: all 0.3s ease;
 }
 
-
-	/* CONTENT WHEN SIDEBAR COLLAPSED */
+	/* EXPANDED CONTENT */
 
 	.main-content.expanded {
 		margin-left: 70px;

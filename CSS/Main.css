@@ -1,89 +1,135 @@
-﻿/* GLOBAL PAGE STYLE */
-body {
-	margin: 0;
-	font-family: "Segoe UI", Arial, sans-serif;
-	background: #f4f6f9;
+﻿/* =========================
+   PAGE HEADER
+========================= */
+
+.page-header {
+	margin-bottom: 30px;
 }
 
-/* SIDEBAR */
-.sidebar {
-	width: 240px;
-	height: calc(100vh - 60px);
-	background: #1F2937;
-	position: fixed;
-	top: 60px;
-	left: 0;
-	transition: 0.3s;
-	overflow: hidden;
+	.page-header h1 {
+		font-size: 34px;
+		color: #1F2937;
+		margin-bottom: 8px;
+	}
+
+	.page-header p {
+		color: #6B7280;
+		font-size: 16px;
+	}
+
+/* =========================
+   DASHBOARD GRID
+========================= */
+
+.dashboard-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 25px;
+	margin-bottom: 40px;
 }
 
-	.sidebar.collapsed {
-		width: 70px;
-	}
+/* =========================
+   DASHBOARD CARD
+========================= */
 
-	.sidebar a {
-		display: block;
-		color: white;
-		text-decoration: none;
-		padding: 15px;
-	}
-
-		.sidebar a:hover {
-			background: #374151;
-		}
-
-/* MAIN CONTENT */
-.main-content {
-	margin-left: 240px;
-	padding: 20px;
-	transition: 0.3s;
-}
-
-	.main-content.expanded {
-		margin-left: 70px;
-	}
-
-/* DASHBOARD CARD */
 .dashboard-card {
-	background: rgba(255, 255, 255, 0.85);
-	background-image: url('../Images/back_grd.png');
-	backdrop-filter: blur(14px);
-	-webkit-backdrop-filter: blur(14px);
-	max-width: 900px;
-	margin: 80px auto;
-	padding: 50px;
-	border-radius: 18px;
-	text-align: center;
-	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-	transition: 0.3s;
+	background: white;
+	border-radius: 20px;
+	padding: 25px;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+	transition: all 0.3s ease;
+	border-left: 6px solid #007f5c;
 }
 
 	.dashboard-card:hover {
 		transform: translateY(-6px);
-		box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
-		
+		box-shadow: 0 10px 30px rgba(0,0,0,0.15);
 	}
 
-	.dashboard-card h1 {
-		font-size: 32px;
-		color: #1F2937;
-	}
+/* =========================
+   CARD ICON
+========================= */
 
-	.dashboard-card p {
-		color: #1F2937;
-	}
-
-/* BUTTON */
-.btn {
-	background: #007f5c;
+.card-icon {
+	width: 70px;
+	height: 70px;
+	border-radius: 18px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 30px;
 	color: white;
-	border: none;
-	padding: 10px 15px;
-	cursor: pointer;
-	border-radius: 30px;
-	
+	flex-shrink: 0;
 }
 
-	.btn:hover {
-		background: #00703c;
+/* COLORS */
+
+.blue {
+	background: #2563EB;
+}
+
+.green {
+	background: #16A34A;
+}
+
+.orange {
+	background: #EA580C;
+}
+
+.red {
+	background: #DC2626;
+}
+
+/* =========================
+   CARD INFO
+========================= */
+
+.card-info h2 {
+	margin: 0;
+	font-size: 32px;
+	color: #111827;
+}
+
+.card-info p {
+	margin-top: 5px;
+	color: #6B7280;
+	font-size: 15px;
+}
+
+/* =========================
+   DASHBOARD PANEL
+========================= */
+
+.dashboard-panel {
+	background: white;
+	padding: 30px;
+	border-radius: 20px;
+	box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+	.dashboard-panel h2 {
+		margin-top: 0;
+		color: #1F2937;
+		margin-bottom: 15px;
 	}
+
+	.dashboard-panel p {
+		color: #6B7280;
+		line-height: 1.7;
+		font-size: 15px;
+	}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+	.dashboard-card {
+		flex-direction: column;
+		text-align: center;
+	}
+}

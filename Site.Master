@@ -6,67 +6,56 @@
 <!DOCTYPE html>
 
 <html>
+
 <head runat="server">
 
     <title>Maintenance Report</title>
 
-    <!-- GLOBAL CSS -->
-    <link href="CSS/Master.css" rel="stylesheet" type="text/css" />
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <!-- PAGE SPECIFIC CSS -->
-    <asp:ContentPlaceHolder ID="head" runat="server">
+    <!-- MASTER CSS -->
+    <link href="CSS/Master.css"
+        rel="stylesheet"
+        type="text/css" />
+
+    <!-- PAGE CSS -->
+    <asp:ContentPlaceHolder
+        ID="head"
+        runat="server">
     </asp:ContentPlaceHolder>
-    <script>
-
-		// BLOCK BACK/FORWARD CACHE
-		window.onpageshow = function (event) {
-
-			if (event.persisted) {
-
-				window.location.reload();
-
-			}
-
-		};
-
-	</script>
-    <script>
-
-		history.pushState(null, null, location.href);
-
-		window.onpopstate = function () {
-
-			history.go(1);
-
-		};
-
-	</script>
 
 </head>
 
 <body>
 
-<form id="form1" runat="server">
+<form id="form1"
+      runat="server"
+      autocomplete="off">
 
     <!-- TOP BAR -->
+
     <div class="topbar">
 
-        <!-- LEFT SECTION -->
         <div class="left-section">
 
             <button type="button"
                     class="menu-toggle"
                     onclick="toggleMenu()">
-                ☰
+
+                <i class="fa-solid fa-bars"></i>
+
             </button>
 
             <span class="system-title">
+
                 Maintenance Report
+
             </span>
 
         </div>
 
-        <!-- USER SECTION -->
         <div class="user-section">
 
             <div class="user-info">
@@ -95,31 +84,78 @@
     </div>
 
     <!-- SIDEBAR -->
-    <div id="sidebar" class="sidebar">
+
+    <div id="sidebar"
+         class="sidebar">
 
         <!-- COMMON MENU -->
-        <a href="Main.aspx">Dashboard</a>
-        <a href="Reports.aspx">Reports</a>
-        <a href="login.aspx">Back To log In</a>
 
+        <a href="Main.aspx">
 
-        <!-- ADMIN ONLY MENU -->
-        <asp:Panel ID="pnlAdmin" runat="server">
+            <i class="fa-solid fa-house"></i>
 
-            <a href="Users.aspx">Users Management</a>
-            <a href="Settings.aspx">System Settings</a>
-            <a href="MaintenanceLogs.aspx">Maintenance Logs</a>
-            <a href="Equipment.aspx">Equipment List</a>
+            <span>Dashboard</span>
+
+        </a>
+
+        <a href="Reports.aspx">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Reports</span>
+
+        </a>
+
+        <!-- ADMIN MENU -->
+
+        <asp:Panel ID="pnlAdmin"
+            runat="server">
+
+            <a href="Users.aspx">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>User Management</span>
+
+            </a>
+
+            <a href="Settings.aspx">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>System Settings</span>
+
+            </a>
+
+            <!-- EXTRA ADMIN OPTIONS -->
+
+            <a href="#">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <span>Maintenance Logs</span>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fa-solid fa-boxes-stacked"></i>
+
+                <span>Equipment List</span>
+
+            </a>
 
         </asp:Panel>
 
     </div>
 
     <!-- MAIN CONTENT -->
+
     <div id="mainContent"
          class="main-content">
 
-        <asp:ContentPlaceHolder ID="MainContent"
+        <asp:ContentPlaceHolder
+            ID="MainContent"
             runat="server">
         </asp:ContentPlaceHolder>
 
@@ -127,8 +163,7 @@
 
 </form>
 
-<!-- SIDEBAR TOGGLE SCRIPT -->
-<script type="text/javascript">
+<script>
 
 	function toggleMenu() {
 
@@ -141,7 +176,6 @@
 		sidebar.classList.toggle("collapsed");
 
 		content.classList.toggle("expanded");
-
 	}
 
 </script>
