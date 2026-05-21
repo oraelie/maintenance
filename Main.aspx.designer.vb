@@ -12,4 +12,22 @@ Option Explicit On
 
 
 Partial Public Class Main
+
+	'''<summary>
+	'''pnlUserView control.
+	'''</summary>
+	'''<remarks>
+	'''Auto-generated field.
+	'''To modify move field declaration from designer file to code-behind file.
+	'''</remarks>
+	Protected WithEvents pnlUserView As Global.System.Web.UI.WebControls.Panel
+
+	'''<summary>
+	'''pnlAdminDashboard control.
+	'''</summary>
+	'''<remarks>
+	'''Auto-generated field.
+	'''To modify move field declaration from designer file to code-behind file.
+	'''</remarks>
+	Protected WithEvents pnlAdminDashboard As Global.System.Web.UI.WebControls.Panel
 End Class
